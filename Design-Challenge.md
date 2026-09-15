@@ -23,4 +23,7 @@ Coding the Curbs voert momenteel quickscans handmatig uit. Medewerkers noteren g
 
 ### Prototypes
 Sieuwke ([repo](https://github.com/SieuwkeSheta/proof-of-concept), [live site](https://proof-of-concept-oodn.onrender.com/))
+Maarten ([repo](https://github.com/MaartentePoele/proof-of-concept), [live site](https://proof-of-concept-uh97.onrender.com/))
+Oumaima ([repo](https://github.com/SieuwkeSheta/proof-of-concept), [live site](https://proof-of-concept-oodn.onrender.com/))
+Lynn ([repo](https://github.com/SieuwkeSheta/proof-of-concept), [live site](https://proof-of-concept-oodn.onrender.com/))
 
