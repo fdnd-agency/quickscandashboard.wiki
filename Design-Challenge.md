@@ -22,8 +22,8 @@ Coding the Curbs voert momenteel quickscans handmatig uit. Medewerkers noteren g
 [Smartzones Endpoint Directus API](https://fdnd-agency.directus.app/items/ctc_smartzone) 
 
 ### Prototypes
-Sieuwke ([repo](https://github.com/SieuwkeSheta/proof-of-concept), [live site](https://proof-of-concept-oodn.onrender.com/))
-Maarten ([repo](https://github.com/MaartentePoele/proof-of-concept), [live site](https://proof-of-concept-uh97.onrender.com/))
-Oumaima ([repo](https://github.com/SieuwkeSheta/proof-of-concept), [live site](https://proof-of-concept-oodn.onrender.com/))
-Lynn ([repo](https://github.com/lynnvdbo/proof-of-concept), [live site](https://proof-of-concept-zqs1.onrender.com/))
+* Sieuwke ([repo](https://github.com/SieuwkeSheta/proof-of-concept), [live site](https://proof-of-concept-oodn.onrender.com/))
+* Maarten ([repo](https://github.com/MaartentePoele/proof-of-concept), [live site](https://proof-of-concept-uh97.onrender.com/))
+* Oumaima ([repo](https://github.com/meemo99/proof-of-concept), [live site](https://proof-of-concept-5k9s.onrender.com/))
+* Lynn ([repo](https://github.com/lynnvdbo/proof-of-concept), [live site](https://proof-of-concept-zqs1.onrender.com/))
 
