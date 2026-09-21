@@ -1,4 +1,3 @@
-# Code conventies
 ## Algemene code conventions
 ### Naamgeving
 * Gebruik betekenisvolle namen voor classes, id's, variables en function namen.
