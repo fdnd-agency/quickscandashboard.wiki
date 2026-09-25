@@ -1,5 +1,5 @@
 ## Mogelijke invoervelden
-- Onderstaande velden geven richting aan het observatieformulier. De exacte indeling kan tijdens het project verder worden aangescherpt.
+**Onderstaande velden geven richting aan het observatieformulier. De exacte indeling kan tijdens het project verder worden aangescherpt.**
 - Locatie en GPS-coördinaten.
 - Datum, tijdstip en observator.
 - Type voertuig: cargobike, personenauto, bestelbus, bakwagen, vrachtwagen, trekker-oplegger of anders.
