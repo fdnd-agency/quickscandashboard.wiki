@@ -1,9 +1,8 @@
-gister gedaan
+# gister gedaan
+- ons werk gepresenteerd aan squadmates.
+- wij hebben hierdoor goede feedback gekregen waar wij wat mee kunnen!
 
-* ons werk gepresenteerd aan squadmates.
-* wij hebben hierdoor goede feedback gekregen waar wij wat mee kunnen!
-
-gekregen feedback:
+## gekregen feedback:
 - mobile first design voor de dashboard
 - dark en lightmode voor de dashboard
 - verduidelijken over de dicteerfunctie (microfoonknop)
@@ -12,10 +11,15 @@ gekregen feedback:
 - knoppen in de form (pijltjes) zodat als je beperkt bent je ook de form kunt navigeren
 - een opsomming van vragen aan het eind van de vragenlijst
 
-kevin:
+### kevin:
 het figma design van de form aangepast via de gekregen feedback.
 
-julian:
+### julian:
 nagedacht over veranderingen design dashboard,
 zoals mobile first en light en darkmode.
+
+# vandaag doen
+- readme af
+- kijken naar mobile first design dashboard
+- image toevoegen aan de form researchen
 
