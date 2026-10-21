@@ -7,6 +7,11 @@ Everything you need to build a Svelte project, powered by [`sv`](https://github.
 If you're seeing this, you've probably already done this step. Congrats!
 
 ```sh
+# install npm
+npm install
+```
+
+```sh
 # create a new project
 npx sv create
 ```
@@ -48,6 +53,12 @@ npm install chart.js
 ```
 otherwise the charts wont work
 
+## Papa parse
+To see the used data you have to install papa parse:
+
+```sh
+npm install papaparse
+```
 ## Deploy
 
 To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
