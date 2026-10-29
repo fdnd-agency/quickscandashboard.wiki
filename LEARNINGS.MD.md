@@ -2,14 +2,15 @@
 ### Teamvragen ronde Doe een rondje per vraag
 ______
 
-Hoe ging de samenwerking?
-- antwoord
+**Hoe ging de samenwerking?**
+- de samenwerking ging oke, we misten vaak contact.
 
-Hebben we de doelen behaald die in ons teamcanvas staat?
-- antwoord
+**Hebben we de doelen behaald die in ons teamcanvas staat?**
+- we hebben niet allemaal de doelen gehaald.
 
-Wat zouden we de volgende keer beter willen doen als team?
-- antwoord
+**Wat zouden we de volgende keer beter willen doen als team?**
+- we zouden graag meer contact met elkaar willen hebben.
+ook hebben steeds vergeten om de daily-standup te documenteren.
 
 
 ## 2. Individuele feedback Geef feedback aan teamleden
@@ -38,7 +39,7 @@ Wat zouden we de volgende keer beter willen doen als team?
 * luka: 
 
 ### Waar ben je trots op?
-* kevin: 
+* kevin: ik ben trots op dat we weer op been zijn gekomen terwijl we een miscommunicatie hebben gehad met de opdrachtgever (de debriefing was incorrect en de opdrachtgever had er niks op aan te merken totdat we in de eerste meeting zaten!)
 
 * julian: 
 
