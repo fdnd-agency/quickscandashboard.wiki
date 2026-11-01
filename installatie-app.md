@@ -1,64 +1,71 @@
-# sv
+## Installatie-instructies
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+### Vereisten
 
-## Creating a project
+- Node.js 24.xx of hoger
+- npm (komt mee met Node)
+- Git
 
-If you're seeing this, you've probably already done this step. Congrats!
+### Installeren
+
+1. Clone de repository:
 
 ```sh
-# install npm
+git clone https://github.com/fdnd-agency/quickscandashboard.git
+cd quickscandashboard
+```
+
+2. Zet je lokale branch op `dev`. Wij werken nooit direct op `main`; zie [CONTRIBUTING.md](./contributing.md):
+
+```sh
+git checkout dev
+```
+
+3. Installeer de dependencies:
+
+```sh
 npm install
 ```
 
-```sh
-# create a new project
-npx sv create
-```
+Dit haalt ook `chart.js` en `papaparse` binnen, want die staan al in `package.json`. Installeer ze dus **niet** apart met `npm install chart.js` — dan kan de versie afwijken van `package-lock.json` en krijg je conflicten bij het mergen.
 
-To recreate this project with the same configuration:
-
-```sh
-# recreate this project
-npx sv@0.17.1 create --template minimal --no-types --install npm ./
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+4. Start de dev-server:
 
 ```sh
 npm run dev
+```
 
-# or start the server and open the app in a new browser tab
+De app staat nu op `http://localhost:5173`. Direct openen in de browser:
+
+```sh
 npm run dev -- --open
 ```
 
-## Building
+### Waar vind je wat
 
-To create a production version of your app:
+| Route | Wat het is |
+| --- | --- |
+| `/dashboard` | Dashboard van de opdrachtgever |
+| `/dashboard/quickscan` | Grafieken op basis van de ingevulde data |
+
+### Databron
+
+De grafieken halen hun data uit een als CSV gepubliceerde Google-spreadsheet. De URL staat in `src/routes/dashboard/quickscan/+page.server.js`.
+
+Krijg je de melding *"Er ging iets mis bij het ophalen van de data"* (HTTP 500), dan is de spreadsheet niet meer publiek toegankelijk. 
+
+### Productie-build
 
 ```sh
 npm run build
 ```
 
-You can preview the production build with `npm run preview`.
-
-## Chart.js 
-
-to use chart.js you have to install it first:
+De build lokaal bekijken:
 
 ```sh
-npm install chart.js
+npm run preview
 ```
-otherwise the charts wont work
 
-## Papa parse
-To see the used data you have to install papa parse:
+Voor deployen gebruiken we `@sveltejs/adapter-auto`, die automatisch de juiste adapter voor Netlify kiest.
 
-```sh
-npm install papaparse
-```
-## Deploy
 
-To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
