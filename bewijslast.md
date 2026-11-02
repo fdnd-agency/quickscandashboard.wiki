@@ -1,6 +1,6 @@
 ## Belanghebbenden informeren(Iskandar CTC)
 _S14: mailcontact omdat Iskandar benieuwd was naar hoe ver we waren._
-<img width="1773" height="687" alt="image" src="https://github.com/user-attachments/assets/c0bdf666-d92e-44d9-964e-6a4f35a4ecae" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c0bdf666-d92e-44d9-964e-6a4f35a4ecae" />
 _S15: Wij en Iskandar wilde een tussentijdse meeting omdat we eerder bezig geweest waren met verkeerd werk, dit wilden we voorkomen. We zouden een korte meeting doen maar hier was geen tijd voor dus hebben we hem via mail en afbeeldingen laten zien waar we waren._
 
 <img width="682" height="664" alt="image" src="https://github.com/user-attachments/assets/72d2ef5d-0c58-4f07-83aa-24d7a5b259b6" />
