@@ -3,7 +3,7 @@
 ______
 
 **Hoe ging de samenwerking?**
-- de samenwerking ging oke, we misten vaak contact.
+- de samenwerking ging goed, met ons ander teammate misten we vaak contact.
 
 **Hebben we de doelen behaald die in ons teamcanvas staat?**
 - we hebben niet allemaal de doelen gehaald.
