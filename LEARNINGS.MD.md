@@ -18,25 +18,25 @@ ook hebben steeds vergeten om de daily-standup te documenteren.
 
 * feedback voor kevin: Werkt goed, fijn dat we op hetzelfde niveau zitten, hiermee vul je elkaar aan. Dit werkt motiverend en houdt het leuk.
 
-* feedback voor julian: 
+* feedback voor julian: fijn om mee samen te werken, is klaar om te gaan lang te gaan zitten en gefocust te werken.
 
-* feedback voor luka: 
+* feedback voor luka: niet tof.
 
 ### Welke tips heb je voor mij
 
 * feedback voor kevin: Naamgevingen voor commits beter laten overeenkomen met de punten waar je aan gaat werken in issues.
 
-* feedback voor julian: 
+* feedback voor julian: als je iets niet af krijgt gewoon opschrijven wat je nog moet doen zodat je het niet vergeet voor de volgende keer.
 
-* feedback voor luka: 
+* feedback voor luka: kom naar de les.
 
 ### Wat zou ik moeten veranderen om prettiger samen te werken
 
 * kevin: niks
 
-* julian: 
+* julian: geen verbeterpunten.
 
-* luka: 
+* luka: lock in.
 
 ### Waar ben je trots op?
 * kevin: ik ben trots op dat we weer op been zijn gekomen terwijl we een miscommunicatie hebben gehad met de opdrachtgever (de debriefing was incorrect en de opdrachtgever had er niks op aan te merken totdat we in de eerste meeting zaten!)
